@@ -2,18 +2,16 @@ name: Update Jura Parliament Data
 
 on:
   schedule:
-    # 2x par jour: 13h et 22h Suisse (12h et 21h UTC)
-    - cron: '0 12 * * *'   # 13h CH
-    - cron: '0 21 * * *'   # 22h CH
-  workflow_dispatch: # Permet l'exécution manuelle
+    - cron: '0 12 * * *'   # 12h UTC
+    - cron: '0 21 * * *'   # 21h UTC
+  workflow_dispatch:
 
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
 
-# Allow only one concurrent deployment
 concurrency:
   group: "pages"
   cancel-in-progress: false
@@ -21,33 +19,33 @@ concurrency:
 jobs:
   update-data:
     runs-on: ubuntu-latest
-    
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        
+
       - name: Setup R
         uses: r-lib/actions/setup-r@v2
         with:
           r-version: '4.3.0'
-          
+
       - name: Install system dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y libcurl4-openssl-dev libssl-dev libxml2-dev
-          
+
       - name: Install R packages
         run: |
           install.packages(c("dplyr", "swissparl", "stringr", "openxlsx", "tidyr", "xfun", "jsonlite", "lubridate"))
         shell: Rscript {0}
-        
+
       - name: Run R script
         run: |
           source("Recherche_Jura.R")
         shell: Rscript {0}
         env:
           CI: true
-          
+
       - name: Commit and push changes
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
@@ -63,27 +61,48 @@ jobs:
   deploy-pages:
     needs: update-data
     runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           ref: main
-          
+
       - name: Pull latest changes
         run: git pull origin main
-        
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
-        
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: '.'
-          
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Wait for Pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          for delay in 0 2 4 8 16 30; do
+            sleep "$delay"
+            if count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
+              -X GET -f name="$ARTIFACT_NAME" --jq '.total_count'); then
+              if [[ "$count" == 1 ]]; then
+                exit 0
+              fi
+            fi
+          done
+          echo "::error::Expected one artifact named $ARTIFACT_NAME before deploying to Pages."
+          exit 1
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}

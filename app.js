@@ -211,27 +211,11 @@ function escapeHtml(text) {
     return div.innerHTML;
 }
 
-function getSessionTypeFromDate(dateStr) {
-    if (!dateStr || !sessionsData.length) {
-        return 'autre';
-    }
-    
-    for (const session of sessionsData) {
-        if (dateStr >= session.start && dateStr <= session.end) {
-            const parts = session.id.split('-');
-            if (parts.length >= 2) {
-                const sessionType = parts[1];
-                if (sessionType.startsWith('speciale')) return 'speciale';
-                if (sessionType === 'printemps') return 'printemps';
-                if (sessionType === 'ete') return 'ete';
-                if (sessionType === 'automne') return 'automne';
-                if (sessionType === 'hiver') return 'hiver';
-            }
-            return 'autre';
-        }
-    }
-    
-    return 'autre';
+function matchesSessionFilter(date, filter) {
+    const session = sessionsData.find(session => date >= session.start && date <= session.end);
+    if (!session) return filter === 'autre';
+    const type = session.id.split('-')[1];
+    return filter === session.id || filter === type;
 }
 
 const partyColors = {
@@ -654,11 +638,8 @@ function applyFilters() {
         }
         
         // Session filter (from URL) - utilise les dates exactes des sessions
-        if (window.sessionFilter && item.date) {
-            const itemSessionType = getSessionTypeFromDate(item.date);
-            if (itemSessionType !== window.sessionFilter) {
-                return false;
-            }
+        if (window.sessionFilter && item.date && !matchesSessionFilter(item.date, window.sessionFilter)) {
+            return false;
         }
         
         // New updates filter (< 4 jours, cohérent avec la bande verte)

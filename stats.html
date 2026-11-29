@@ -141,7 +141,7 @@
             
             <div class="stats-row">
                 <div class="stat-card">
-                    <h3>📈 Évolution par année <button class="chart-screenshot-btn" onclick="downloadChart('yearChart', 'objets-par-annee')" title="Télécharger l'image">📷</button></h3>
+                    <h3>📈 <span id="yearChartTitle">Évolution par année</span> <button class="chart-screenshot-btn" onclick="downloadChart('yearChart', 'objets-par-annee')" title="Télécharger l'image">📷</button></h3>
                     <div class="chart-container-wide">
                         <canvas id="yearChart"></canvas>
                     </div>
@@ -253,6 +253,7 @@
     </footer>
 
     <button id="scrollTopBtn" class="scroll-top-btn" title="Retour en haut">↑</button>
+    <script src="stats-year-chart.js"></script>
     <script src="stats.js"></script>
     <script>
         const scrollBtn = document.getElementById('scrollTopBtn');

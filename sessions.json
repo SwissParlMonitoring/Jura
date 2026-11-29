@@ -552,6 +552,166 @@
       "start": "2027-12-06",
       "end": "2027-12-23",
       "type": "ordinaire"
+    },
+    {
+      "id": "2028-printemps",
+      "name_fr": "Session de printemps 2028",
+      "name_de": "Frühjahrssession 2028",
+      "start": "2028-02-28",
+      "end": "2028-03-17",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2028-speciale",
+      "name_fr": "Session spéciale 2028",
+      "name_de": "Sondersession 2028",
+      "start": "2028-05-01",
+      "end": "2028-05-05",
+      "type": "speciale"
+    },
+    {
+      "id": "2028-ete",
+      "name_fr": "Session d'été 2028",
+      "name_de": "Sommersession 2028",
+      "start": "2028-05-29",
+      "end": "2028-06-16",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2028-automne",
+      "name_fr": "Session d'automne 2028",
+      "name_de": "Herbstsession 2028",
+      "start": "2028-09-11",
+      "end": "2028-09-29",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2028-hiver",
+      "name_fr": "Session d'hiver 2028",
+      "name_de": "Wintersession 2028",
+      "start": "2028-11-27",
+      "end": "2028-12-15",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2029-printemps",
+      "name_fr": "Session de printemps 2029",
+      "name_de": "Frühjahrssession 2029",
+      "start": "2029-02-26",
+      "end": "2029-03-16",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2029-speciale",
+      "name_fr": "Session spéciale 2029",
+      "name_de": "Sondersession 2029",
+      "start": "2029-04-23",
+      "end": "2029-04-27",
+      "type": "speciale"
+    },
+    {
+      "id": "2029-ete",
+      "name_fr": "Session d'été 2029",
+      "name_de": "Sommersession 2029",
+      "start": "2029-05-28",
+      "end": "2029-06-15",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2029-automne",
+      "name_fr": "Session d'automne 2029",
+      "name_de": "Herbstsession 2029",
+      "start": "2029-09-10",
+      "end": "2029-09-28",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2029-hiver",
+      "name_fr": "Session d'hiver 2029",
+      "name_de": "Wintersession 2029",
+      "start": "2029-11-26",
+      "end": "2029-12-14",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2030-printemps",
+      "name_fr": "Session de printemps 2030",
+      "name_de": "Frühjahrssession 2030",
+      "start": "2030-03-04",
+      "end": "2030-03-22",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2030-speciale",
+      "name_fr": "Session spéciale 2030",
+      "name_de": "Sondersession 2030",
+      "start": "2030-05-06",
+      "end": "2030-05-10",
+      "type": "speciale"
+    },
+    {
+      "id": "2030-ete",
+      "name_fr": "Session d'été 2030",
+      "name_de": "Sommersession 2030",
+      "start": "2030-06-03",
+      "end": "2030-06-21",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2030-automne",
+      "name_fr": "Session d'automne 2030",
+      "name_de": "Herbstsession 2030",
+      "start": "2030-09-09",
+      "end": "2030-09-27",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2030-hiver",
+      "name_fr": "Session d'hiver 2030",
+      "name_de": "Wintersession 2030",
+      "start": "2030-11-25",
+      "end": "2030-12-13",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2031-printemps",
+      "name_fr": "Session de printemps 2031",
+      "name_de": "Frühjahrssession 2031",
+      "start": "2031-03-03",
+      "end": "2031-03-21",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2031-speciale",
+      "name_fr": "Session spéciale 2031",
+      "name_de": "Sondersession 2031",
+      "start": "2031-04-28",
+      "end": "2031-05-02",
+      "type": "speciale"
+    },
+    {
+      "id": "2031-ete",
+      "name_fr": "Session d'été 2031",
+      "name_de": "Sommersession 2031",
+      "start": "2031-06-02",
+      "end": "2031-06-20",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2031-automne",
+      "name_fr": "Session d'automne 2031",
+      "name_de": "Herbstsession 2031",
+      "start": "2031-09-08",
+      "end": "2031-09-26",
+      "type": "ordinaire"
+    },
+    {
+      "id": "2031-hiver",
+      "name_fr": "Session d'hiver 2031",
+      "name_de": "Wintersession 2031",
+      "start": "2031-12-01",
+      "end": "2031-12-19",
+      "type": "ordinaire"
     }
   ]
 }

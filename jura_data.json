@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-29T21:11:00",
+    "updated": "2026-11-30T02:22:46",
     "total_count": 173,
     "source": "Swiss Parliament API",
     "legislature": 52,
@@ -16,7 +16,7 @@
     "themes_de": "Analyse und Anpassung von Subventionen mit biodiversitätsschädigender Wirkung in den Kantonen. Hat der Bund den Lead übernommen? (Candan, SP) ; Wald wächst, Kulturland schwindet. Braucht es ein Waldflächenkonto?  (Gartmann, SVP) ; Krankenkassenprämien. Pingpong mit der Verantwortung (Dobler, SP) ; Wiederansiedlung des Wisents im Jura. Sicherheit, Haftung und Folgen einer Freilassung (Stettler, SVP) ; Die vollständige Umsetzung des Aktionsplans für den Doubs sicherstellen (Crevoisier, SP) ; Long-Covid und Invalidenversicherung. Die einheitliche Anwendung des Bundesrechts in allen Kantonen sicherstellen (Juillard, Die Mitte) ; Arbeitslosigkeit bei älteren Personen. Zieht sich der Bund im denkbar ungünstigsten Moment zurück? (Dobler, SP) ; Berufs-, Studien- und Laufbahnberatung. Querschnittsfunktion statt Nischenangebot (Blunschy, Die Mitte) ; Sitzverteilung im Nationalrat nach der Zahl der Stimmberechtigten (Knutti, SVP) ; Waffenbesitz. Übernahme des für die Fahreignung bestehenden IV-Meldeverfahrens  (Dobler, SP) ; AHV- und IV-Gesetz mit der Inkassohilfeverordnung in Einklang bringen (Dobler, SP) ; Verkehr '45. Verlässlichkeit der Raum- und Siedlungsentwicklung bei Bahnprojekten (de, GRÜNE) ; Bedrohungsmanagement schweizweit stärken, Gefährdung früh erkennen und Gewalttaten verhindern (Locher, SP) ; Mercosur: Wie sollen die 517 Millionen für die Landwirtschaft finanziert werden? (Dobler, SP) ; Grenzsicherheit: Instabilität als Führungsstil? (Dobler, SP) ; Schienengüterverkehr: Wird die Westschweiz geopfert?  (Dobler, SP) ; Der Bund gibt den Apron im Doubs auf (Dobler, SP)",
     "session_start": "2026-09-14",
     "session_end": "2026-10-02",
-    "display_until": "2026-11-30",
+    "display_until": "2027-03-01",
     "count": 17,
     "by_type": {
       "Ip.": 10,

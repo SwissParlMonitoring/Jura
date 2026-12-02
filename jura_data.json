@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-02T09:45:11",
-    "total_count": 173,
+    "updated": "2026-12-02T16:32:52",
+    "total_count": 174,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": []
+    "new_ids": "26.4750"
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -40,6 +40,23 @@
     }
   },
   "items": [
+    {
+      "shortId": "26.4750",
+      "title": "Myopathie atypique des équidés : renforcer la prévention et accompagner les détenteurs de chevaux ",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Pahud Yvan",
+      "party": "UDC",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264750",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264750",
+      "mention": "Élu",
+      "text": "<p><strong>Myopathie atypique des équidés : renforcer la prévention et accompagner les détenteurs de chevaux<\/strong><\/p><p>&nbsp;<\/p><p>La myopathie atypique des équidés est une intoxication grave, provoquée par l'ingestion de toxines présentes notamment dans les samares et les jeunes plantules de l'érable sycomore. Cette affection peut entraîner une mortalité très élevée chez les chevaux.<\/p><p>Ces derniers jours, plusieurs cas ont été signalés en Suisse, notamment dans les cantons du Jura et de Fribourg. Cette situation suscite de vives inquiétudes auprès des propriétaires de chevaux et des éleveurs, qui peuvent subir des pertes animales importantes ainsi que des frais vétérinaires considérables.<\/p><p>Cette maladie n'étant pas contagieuse, elle ne relève pas de la législation fédérale sur les épizooties. Il ne s'agit pas ici de demander un système d'indemnisation publique, mais de rechercher des solutions concrètes pour prévenir les intoxications et limiter les risques.<\/p><p>La présence d'érables sycomores à proximité des pâturages constitue une difficulté supplémentaire. Les possibilités d'abattage ou d'intervention sur ces arbres peuvent être limitées par les dispositions relatives à la protection de la nature et des arbres.<\/p><p>Dans ce contexte, le Conseil fédéral est prié de répondre aux questions suivantes :<\/p><ol><li>Le Conseil fédéral connaît-il l'ampleur actuelle de la myopathie atypique des équidés en Suisse et dispose-t-il de données sur son évolution et sa répartition géographique ?<\/li><li>Quelles mesures d'information et de prévention sont actuellement mises à disposition des détenteurs de chevaux et des éleveurs ?<\/li><li>Le Conseil fédéral estime-t-il nécessaire de renforcer la diffusion des alertes saisonnières et des recommandations pratiques, en collaboration avec les organisations spécialisées, les vétérinaires et les cantons ?<\/li><li>Quelles possibilités existent pour faciliter les interventions sur les érables sycomores présentant un risque avéré pour les chevaux, notamment par l'élagage ou, lorsque cela est nécessaire, l'abattage ?<\/li><li>Le Conseil fédéral est-il disposé à examiner, avec les cantons et les organisations concernées, des mesures pragmatiques supplémentaires afin de mieux protéger les équidés contre cette intoxication ?<\/li><\/ol>"
+    },
     {
       "shortId": "26.4394",
       "title": "Analyse et adaptation des subventions préjudiciables à la biodiversité dans les cantons. La Confédération a-t-elle pris les choses en main ?",

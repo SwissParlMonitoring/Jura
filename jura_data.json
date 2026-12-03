@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-03T14:07:58",
+    "updated": "2026-12-03T20:56:23",
     "total_count": 174,
     "source": "Swiss Parliament API",
     "legislature": 52,
@@ -1732,7 +1732,7 @@
       "title_it": "Misure finalizzate a rendere i due ex Semicantoni di Basilea Città e Basilea Campagna Cantoni a pieno titolo",
       "author": "Basel-Landschaft",
       "type": "Kt. Iv.",
-      "status": "In Ständerat geplant / Planifié au Conseil des Etats",
+      "status": "In Kommission des Nationalrats / En commission du Conseil national",
       "department": "EJPD",
       "date": "2025-09-02",
       "date_maj": "2026-03-26",

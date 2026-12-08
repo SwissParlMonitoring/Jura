@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-08T07:00:11",
-    "total_count": 174,
+    "updated": "2026-12-08T22:49:12",
+    "total_count": 175,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": []
+    "new_ids": "26.8260"
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -40,6 +40,22 @@
     }
   },
   "items": [
+    {
+      "shortId": "26.8260",
+      "title": "Titre suit",
+      "title_de": "Atommüllager für neue AKWs",
+      "author": "Gantenbein Laura",
+      "party": "VERT-E-S",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-08",
+      "date_maj": "2026-12-08",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268260",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268260",
+      "mention": "Élu",
+      "text_de": "<p>Kann der Bundesrat ausschliessen, dass eine anhaltende Blockade bei den bautechnischen Nachweisen in Nördlich Lägern zu einer grundsätzlichen Überprüfung der Standortwahl führt – einschliesslich eines Rückkommens auf weniger tief liegende Wirtgesteine wie die Effinger Schichten im Kanton Solothurn am Jura Südfuss?<\/p>"
+    },
     {
       "shortId": "26.4750",
       "title": "Myopathie atypique des équidés : renforcer la prévention et accompagner les détenteurs de chevaux ",

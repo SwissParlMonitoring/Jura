@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-08T22:49:12",
+    "updated": "2026-12-09T05:16:32",
     "total_count": 175,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": "26.8260"
+    "new_ids": []
   },
   "session_summary": {
     "session_id": "2026-automne",

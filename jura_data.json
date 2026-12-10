@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-09T05:16:32",
+    "updated": "2026-12-10T01:57:36",
     "total_count": 175,
     "source": "Swiss Parliament API",
     "legislature": 52,
@@ -42,7 +42,7 @@
   "items": [
     {
       "shortId": "26.8260",
-      "title": "Titre suit",
+      "title": "Dépôts de déchets pour les nouvelles centrales nucléaires",
       "title_de": "Atommüllager für neue AKWs",
       "author": "Gantenbein Laura",
       "party": "VERT-E-S",
@@ -54,7 +54,11 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268260",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268260",
       "mention": "Élu",
-      "text_de": "<p>Kann der Bundesrat ausschliessen, dass eine anhaltende Blockade bei den bautechnischen Nachweisen in Nördlich Lägern zu einer grundsätzlichen Überprüfung der Standortwahl führt – einschliesslich eines Rückkommens auf weniger tief liegende Wirtgesteine wie die Effinger Schichten im Kanton Solothurn am Jura Südfuss?<\/p>"
+      "text": "<p>Le Conseil fédéral peut-il exclure qu’un blocage prolongé concernant les justifications techniques relatives à la construction à Nord des Lägern conduise à une réévaluation fondamentale du choix du site – y compris un retour à des roches d’accueil situées à moindre profondeur, telles que les couches d’Effingen dans le canton de Soleure, au pied sud du Jura&nbsp;?<\/p>",
+      "text_de": "<p>Kann der Bundesrat ausschliessen, dass eine anhaltende Blockade bei den bautechnischen Nachweisen in Nördlich Lägern zu einer grundsätzlichen Überprüfung der Standortwahl führt – einschliesslich eines Rückkommens auf weniger tief liegende Wirtgesteine wie die Effinger Schichten im Kanton Solothurn am Jura Südfuss?<\/p>",
+      "tags": "Environnement|Énergie",
+      "tags_de": "Umwelt|Energie",
+      "tags_it": "Ambiente|Energia"
     },
     {
       "shortId": "26.4750",

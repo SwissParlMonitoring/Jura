@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-15T09:09:39",
+    "updated": "2026-12-15T15:13:43",
     "total_count": 178,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": ["26.4818", "26.8228", "26.8205"]
+    "new_ids": []
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -12,8 +12,8 @@
     "title_de": "Zusammenfassung der Herbstsession 2026",
     "text_fr": "Durant la Session d'automne 2026 (14.09 - 02.10.2026), 17 interventions mentionnant le Jura ou la péréquation financière (RPT) ont été déposées ou ont fait l'objet d'une réponse du Conseil fédéral : 10 interpellations, 4 questions, 3 motions. 15 au Conseil national et 2 au Conseil des États. Les partis les plus actifs : PS, UDC, Le Centre.",
     "text_de": "Während der Herbstsession 2026 (14.09 - 02.10.2026) wurden 17 Vorstösse mit Bezug zum Kanton Jura oder zum Finanzausgleich (RPT) eingereicht oder mit einer Antwort des Bundesrates versehen: 10 Interpellationen, 4 Anfragen, 3 Motionen. 15 im Nationalrat und 2 im Ständerat. Die aktivsten Parteien: SP, SVP, Die Mitte.",
-    "themes_fr": "COVID long et assurance-invalidité. Garantir une application uniforme du droit fédéral dans tous les cantons (Juillard, Le Centre) ; Analyse et adaptation des subventions préjudiciables à la biodiversité dans les cantons. La Confédération a-t-elle pris les choses en main ? (Candan, PS) ; La forêt croît au détriment des terres agricoles. Que faire ?  (Gartmann, UDC) ; Primes maladie. Le ping-pong des responsabilités (Dobler, PS) ; Introduction du bison d'Europe dans le Jura. Sécurité, responsabilité et conséquences d'une mise en liberté (Stettler, UDC) ; Garantir la concrétisation complète du Plan d'action Doubs (Crevoisier, PS) ; Chômage des seniors. La Confédération se désengage-t-elle au pire moment ? (Dobler, PS) ; Orientation professionnelle, universitaire et de carrière. Une fonction transversale plutôt qu'une offre de niche (Blunschy, Le Centre) ; Répartition des sièges au Conseil national en fonction du nombre d'électeurs (Knutti, UDC) ; Détention d'armes. Reprendre le mécanisme AI de signalement existant pour l'aptitude à la conduite (Dobler, PS) ; Rendre la LAVS et la LAI compatibles avec l'ordonnance sur l'aide au recouvrement (Dobler, PS) ; Transports '45. Fiabilité du développement territorial et urbain dans les projets ferroviaires (de, VERT-E-S) ; Renforcer la gestion des menaces à l'échelle nationale, améliorer la détection précoce et empêcher les actes violents (Locher, PS) ; Mercosur : comment financer les 517 millions pour l'agriculture ? (Dobler, PS) ; Sécurité aux frontières : l'instabilité comme mode de gestion ? (Dobler, PS) ; Fret ferroviaire : la Suisse romande sacrifiée ?  (Dobler, PS) ; La Confédération abandonne l'apron du Doubs (Dobler, PS)",
-    "themes_de": "Long-Covid und Invalidenversicherung. Die einheitliche Anwendung des Bundesrechts in allen Kantonen sicherstellen (Juillard, Die Mitte) ; Analyse und Anpassung von Subventionen mit biodiversitätsschädigender Wirkung in den Kantonen. Hat der Bund den Lead übernommen? (Candan, SP) ; Wald wächst, Kulturland schwindet. Braucht es ein Waldflächenkonto?  (Gartmann, SVP) ; Krankenkassenprämien. Pingpong mit der Verantwortung (Dobler, SP) ; Wiederansiedlung des Wisents im Jura. Sicherheit, Haftung und Folgen einer Freilassung (Stettler, SVP) ; Die vollständige Umsetzung des Aktionsplans für den Doubs sicherstellen (Crevoisier, SP) ; Arbeitslosigkeit bei älteren Personen. Zieht sich der Bund im denkbar ungünstigsten Moment zurück? (Dobler, SP) ; Berufs-, Studien- und Laufbahnberatung. Querschnittsfunktion statt Nischenangebot (Blunschy, Die Mitte) ; Sitzverteilung im Nationalrat nach der Zahl der Stimmberechtigten (Knutti, SVP) ; Waffenbesitz. Übernahme des für die Fahreignung bestehenden IV-Meldeverfahrens  (Dobler, SP) ; AHV- und IV-Gesetz mit der Inkassohilfeverordnung in Einklang bringen (Dobler, SP) ; Verkehr '45. Verlässlichkeit der Raum- und Siedlungsentwicklung bei Bahnprojekten (de, GRÜNE) ; Bedrohungsmanagement schweizweit stärken, Gefährdung früh erkennen und Gewalttaten verhindern (Locher, SP) ; Mercosur: Wie sollen die 517 Millionen für die Landwirtschaft finanziert werden? (Dobler, SP) ; Grenzsicherheit: Instabilität als Führungsstil? (Dobler, SP) ; Schienengüterverkehr: Wird die Westschweiz geopfert?  (Dobler, SP) ; Der Bund gibt den Apron im Doubs auf (Dobler, SP)",
+    "themes_fr": "Garantir la concrétisation complète du Plan d'action Doubs (Crevoisier, PS) ; COVID long et assurance-invalidité. Garantir une application uniforme du droit fédéral dans tous les cantons (Juillard, Le Centre) ; Analyse et adaptation des subventions préjudiciables à la biodiversité dans les cantons. La Confédération a-t-elle pris les choses en main ? (Candan, PS) ; La forêt croît au détriment des terres agricoles. Que faire ?  (Gartmann, UDC) ; Primes maladie. Le ping-pong des responsabilités (Dobler, PS) ; Introduction du bison d'Europe dans le Jura. Sécurité, responsabilité et conséquences d'une mise en liberté (Stettler, UDC) ; Chômage des seniors. La Confédération se désengage-t-elle au pire moment ? (Dobler, PS) ; Orientation professionnelle, universitaire et de carrière. Une fonction transversale plutôt qu'une offre de niche (Blunschy, Le Centre) ; Répartition des sièges au Conseil national en fonction du nombre d'électeurs (Knutti, UDC) ; Détention d'armes. Reprendre le mécanisme AI de signalement existant pour l'aptitude à la conduite (Dobler, PS) ; Rendre la LAVS et la LAI compatibles avec l'ordonnance sur l'aide au recouvrement (Dobler, PS) ; Transports '45. Fiabilité du développement territorial et urbain dans les projets ferroviaires (de, VERT-E-S) ; Renforcer la gestion des menaces à l'échelle nationale, améliorer la détection précoce et empêcher les actes violents (Locher, PS) ; Mercosur : comment financer les 517 millions pour l'agriculture ? (Dobler, PS) ; Sécurité aux frontières : l'instabilité comme mode de gestion ? (Dobler, PS) ; Fret ferroviaire : la Suisse romande sacrifiée ?  (Dobler, PS) ; La Confédération abandonne l'apron du Doubs (Dobler, PS)",
+    "themes_de": "Die vollständige Umsetzung des Aktionsplans für den Doubs sicherstellen (Crevoisier, SP) ; Long-Covid und Invalidenversicherung. Die einheitliche Anwendung des Bundesrechts in allen Kantonen sicherstellen (Juillard, Die Mitte) ; Analyse und Anpassung von Subventionen mit biodiversitätsschädigender Wirkung in den Kantonen. Hat der Bund den Lead übernommen? (Candan, SP) ; Wald wächst, Kulturland schwindet. Braucht es ein Waldflächenkonto?  (Gartmann, SVP) ; Krankenkassenprämien. Pingpong mit der Verantwortung (Dobler, SP) ; Wiederansiedlung des Wisents im Jura. Sicherheit, Haftung und Folgen einer Freilassung (Stettler, SVP) ; Arbeitslosigkeit bei älteren Personen. Zieht sich der Bund im denkbar ungünstigsten Moment zurück? (Dobler, SP) ; Berufs-, Studien- und Laufbahnberatung. Querschnittsfunktion statt Nischenangebot (Blunschy, Die Mitte) ; Sitzverteilung im Nationalrat nach der Zahl der Stimmberechtigten (Knutti, SVP) ; Waffenbesitz. Übernahme des für die Fahreignung bestehenden IV-Meldeverfahrens  (Dobler, SP) ; AHV- und IV-Gesetz mit der Inkassohilfeverordnung in Einklang bringen (Dobler, SP) ; Verkehr '45. Verlässlichkeit der Raum- und Siedlungsentwicklung bei Bahnprojekten (de, GRÜNE) ; Bedrohungsmanagement schweizweit stärken, Gefährdung früh erkennen und Gewalttaten verhindern (Locher, SP) ; Mercosur: Wie sollen die 517 Millionen für die Landwirtschaft finanziert werden? (Dobler, SP) ; Grenzsicherheit: Instabilität als Führungsstil? (Dobler, SP) ; Schienengüterverkehr: Wird die Westschweiz geopfert?  (Dobler, SP) ; Der Bund gibt den Apron im Doubs auf (Dobler, SP)",
     "session_start": "2026-09-14",
     "session_end": "2026-10-02",
     "display_until": "2027-03-01",
@@ -28,15 +28,15 @@
       "CE": 2
     },
     "interventions": {
-      "shortId": ["26.4261", "26.4394", "26.4413", "26.4418", "26.4146", "26.4701", "26.4339", "26.4307", "26.4308", "26.4338", "26.4169", "26.4118", "26.4127", "26.7901", "26.7687", "26.7688", "26.7829"],
-      "title": ["COVID long et assurance-invalidité. Garantir une application uniforme du droit fédéral dans tous les cantons", "Analyse et adaptation des subventions préjudiciables à la biodiversité dans les cantons. La Confédération a-t-elle pris les choses en main ?", "La forêt croît au détriment des terres agricoles. Que faire ? ", "Primes maladie. Le ping-pong des responsabilités", "Introduction du bison d'Europe dans le Jura. Sécurité, responsabilité et conséquences d'une mise en liberté", "Garantir la concrétisation complète du Plan d'action Doubs", "Chômage des seniors. La Confédération se désengage-t-elle au pire moment ?", "Orientation professionnelle, universitaire et de carrière. Une fonction transversale plutôt qu'une offre de niche", "Répartition des sièges au Conseil national en fonction du nombre d'électeurs", "Détention d'armes. Reprendre le mécanisme AI de signalement existant pour l'aptitude à la conduite", "Rendre la LAVS et la LAI compatibles avec l'ordonnance sur l'aide au recouvrement", "Transports '45. Fiabilité du développement territorial et urbain dans les projets ferroviaires", "Renforcer la gestion des menaces à l'échelle nationale, améliorer la détection précoce et empêcher les actes violents", "Mercosur : comment financer les 517 millions pour l'agriculture ?", "Sécurité aux frontières : l'instabilité comme mode de gestion ?", "Fret ferroviaire : la Suisse romande sacrifiée ? ", "La Confédération abandonne l'apron du Doubs"],
-      "title_de": ["Long-Covid und Invalidenversicherung. Die einheitliche Anwendung des Bundesrechts in allen Kantonen sicherstellen", "Analyse und Anpassung von Subventionen mit biodiversitätsschädigender Wirkung in den Kantonen. Hat der Bund den Lead übernommen?", "Wald wächst, Kulturland schwindet. Braucht es ein Waldflächenkonto? ", "Krankenkassenprämien. Pingpong mit der Verantwortung", "Wiederansiedlung des Wisents im Jura. Sicherheit, Haftung und Folgen einer Freilassung", "Die vollständige Umsetzung des Aktionsplans für den Doubs sicherstellen", "Arbeitslosigkeit bei älteren Personen. Zieht sich der Bund im denkbar ungünstigsten Moment zurück?", "Berufs-, Studien- und Laufbahnberatung. Querschnittsfunktion statt Nischenangebot", "Sitzverteilung im Nationalrat nach der Zahl der Stimmberechtigten", "Waffenbesitz. Übernahme des für die Fahreignung bestehenden IV-Meldeverfahrens ", "AHV- und IV-Gesetz mit der Inkassohilfeverordnung in Einklang bringen", "Verkehr '45. Verlässlichkeit der Raum- und Siedlungsentwicklung bei Bahnprojekten", "Bedrohungsmanagement schweizweit stärken, Gefährdung früh erkennen und Gewalttaten verhindern", "Mercosur: Wie sollen die 517 Millionen für die Landwirtschaft finanziert werden?", "Grenzsicherheit: Instabilität als Führungsstil?", "Schienengüterverkehr: Wird die Westschweiz geopfert? ", "Der Bund gibt den Apron im Doubs auf"],
-      "title_it": ["Sindrome post COVID-19 e assicurazione invalidità. Garantire un'applicazione uniforme del diritto federale in tutti i Cantoni", "Analisi e adeguamento di sussidi con effetti dannosi per la biodiversità nei Cantoni. La Confederazione ha assunto un ruolo direttivo?", "I boschi aumentano, i terreni coltivi diminuiscono. È necessario un censimento delle superfici forestali? ", "Premi di cassa malati. Il rimpallo delle responsabilità", "Reintroduzione del bisonte europeo nel Giura. Sicurezza, responsabilità e conseguenze del rilascio in libertà", "Garantire la completa attuazione del Piano d'azione Doubs", "Disoccupazione dei senior. La Confederazione si sottrae ai suoi impegni proprio nel momento peggiore?", "Orientamento professionale, universitario e di carriera. Ruolo trasversale anziché offerta di nicchia", "Ripartizione dei seggi in Consiglio nazionale secondo il numero degli aventi diritto di voto", "Detenzione di armi. Riprendere il meccanismo di comunicazione previsto dall'AI per la capacità di condurre", "Rendere la LAVS e la LAI compatibili con l'ordinanza sull'aiuto all'incasso", "Trasporti '45. Affidabilità dello sviluppo territoriale e degli insediamenti per i progetti ferroviari", "Rafforzare la gestione delle minacce a livello nazionale, individuare precocemente i rischi e prevenire gli atti di violenza", null, null, null, null],
-      "author": ["Juillard Charles", "Candan Hasan", "Gartmann Walter", "Dobler Loïc", "Stettler Thomas", "Crevoisier Crelier Mathilde", "Dobler Loïc", "Blunschy Dominik", "Knutti Thomas", "Dobler Loïc", "Dobler Loïc", "de Meuron Andrea", "Locher Miriam", "Dobler Loïc", "Dobler Loïc", "Dobler Loïc", "Dobler Loïc"],
-      "party": ["Le Centre", "PS", "UDC", "PS", "UDC", "PS", "PS", "Le Centre", "UDC", "PS", "PS", "VERT-E-S", "PS", "PS", "PS", "PS", "PS"],
-      "type": ["Ip.", "Ip.", "Ip.", "Ip.", "Ip.", "Mo.", "Ip.", "Ip.", "Ip.", "Mo.", "Mo.", "Ip.", "Ip.", "Fra.", "Fra.", "Fra.", "Fra."],
-      "url_fr": ["https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264261", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264394", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264413", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264418", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264146", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264339", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264307", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264308", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264338", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264169", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264118", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264127", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267901", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267687", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267688", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267829"],
-      "url_de": ["https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264261", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264394", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264413", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264418", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264146", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264339", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264307", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264308", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264338", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264169", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264118", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264127", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267901", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267687", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267688", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267829"]
+      "shortId": ["26.4701", "26.4261", "26.4394", "26.4413", "26.4418", "26.4146", "26.4339", "26.4307", "26.4308", "26.4338", "26.4169", "26.4118", "26.4127", "26.7901", "26.7687", "26.7688", "26.7829"],
+      "title": ["Garantir la concrétisation complète du Plan d'action Doubs", "COVID long et assurance-invalidité. Garantir une application uniforme du droit fédéral dans tous les cantons", "Analyse et adaptation des subventions préjudiciables à la biodiversité dans les cantons. La Confédération a-t-elle pris les choses en main ?", "La forêt croît au détriment des terres agricoles. Que faire ? ", "Primes maladie. Le ping-pong des responsabilités", "Introduction du bison d'Europe dans le Jura. Sécurité, responsabilité et conséquences d'une mise en liberté", "Chômage des seniors. La Confédération se désengage-t-elle au pire moment ?", "Orientation professionnelle, universitaire et de carrière. Une fonction transversale plutôt qu'une offre de niche", "Répartition des sièges au Conseil national en fonction du nombre d'électeurs", "Détention d'armes. Reprendre le mécanisme AI de signalement existant pour l'aptitude à la conduite", "Rendre la LAVS et la LAI compatibles avec l'ordonnance sur l'aide au recouvrement", "Transports '45. Fiabilité du développement territorial et urbain dans les projets ferroviaires", "Renforcer la gestion des menaces à l'échelle nationale, améliorer la détection précoce et empêcher les actes violents", "Mercosur : comment financer les 517 millions pour l'agriculture ?", "Sécurité aux frontières : l'instabilité comme mode de gestion ?", "Fret ferroviaire : la Suisse romande sacrifiée ? ", "La Confédération abandonne l'apron du Doubs"],
+      "title_de": ["Die vollständige Umsetzung des Aktionsplans für den Doubs sicherstellen", "Long-Covid und Invalidenversicherung. Die einheitliche Anwendung des Bundesrechts in allen Kantonen sicherstellen", "Analyse und Anpassung von Subventionen mit biodiversitätsschädigender Wirkung in den Kantonen. Hat der Bund den Lead übernommen?", "Wald wächst, Kulturland schwindet. Braucht es ein Waldflächenkonto? ", "Krankenkassenprämien. Pingpong mit der Verantwortung", "Wiederansiedlung des Wisents im Jura. Sicherheit, Haftung und Folgen einer Freilassung", "Arbeitslosigkeit bei älteren Personen. Zieht sich der Bund im denkbar ungünstigsten Moment zurück?", "Berufs-, Studien- und Laufbahnberatung. Querschnittsfunktion statt Nischenangebot", "Sitzverteilung im Nationalrat nach der Zahl der Stimmberechtigten", "Waffenbesitz. Übernahme des für die Fahreignung bestehenden IV-Meldeverfahrens ", "AHV- und IV-Gesetz mit der Inkassohilfeverordnung in Einklang bringen", "Verkehr '45. Verlässlichkeit der Raum- und Siedlungsentwicklung bei Bahnprojekten", "Bedrohungsmanagement schweizweit stärken, Gefährdung früh erkennen und Gewalttaten verhindern", "Mercosur: Wie sollen die 517 Millionen für die Landwirtschaft finanziert werden?", "Grenzsicherheit: Instabilität als Führungsstil?", "Schienengüterverkehr: Wird die Westschweiz geopfert? ", "Der Bund gibt den Apron im Doubs auf"],
+      "title_it": ["Garantire la completa attuazione del Piano d'azione Doubs", "Sindrome post COVID-19 e assicurazione invalidità. Garantire un'applicazione uniforme del diritto federale in tutti i Cantoni", "Analisi e adeguamento di sussidi con effetti dannosi per la biodiversità nei Cantoni. La Confederazione ha assunto un ruolo direttivo?", "I boschi aumentano, i terreni coltivi diminuiscono. È necessario un censimento delle superfici forestali? ", "Premi di cassa malati. Il rimpallo delle responsabilità", "Reintroduzione del bisonte europeo nel Giura. Sicurezza, responsabilità e conseguenze del rilascio in libertà", "Disoccupazione dei senior. La Confederazione si sottrae ai suoi impegni proprio nel momento peggiore?", "Orientamento professionale, universitario e di carriera. Ruolo trasversale anziché offerta di nicchia", "Ripartizione dei seggi in Consiglio nazionale secondo il numero degli aventi diritto di voto", "Detenzione di armi. Riprendere il meccanismo di comunicazione previsto dall'AI per la capacità di condurre", "Rendere la LAVS e la LAI compatibili con l'ordinanza sull'aiuto all'incasso", "Trasporti '45. Affidabilità dello sviluppo territoriale e degli insediamenti per i progetti ferroviari", "Rafforzare la gestione delle minacce a livello nazionale, individuare precocemente i rischi e prevenire gli atti di violenza", null, null, null, null],
+      "author": ["Crevoisier Crelier Mathilde", "Juillard Charles", "Candan Hasan", "Gartmann Walter", "Dobler Loïc", "Stettler Thomas", "Dobler Loïc", "Blunschy Dominik", "Knutti Thomas", "Dobler Loïc", "Dobler Loïc", "de Meuron Andrea", "Locher Miriam", "Dobler Loïc", "Dobler Loïc", "Dobler Loïc", "Dobler Loïc"],
+      "party": ["PS", "Le Centre", "PS", "UDC", "PS", "UDC", "PS", "Le Centre", "UDC", "PS", "PS", "VERT-E-S", "PS", "PS", "PS", "PS", "PS"],
+      "type": ["Mo.", "Ip.", "Ip.", "Ip.", "Ip.", "Ip.", "Ip.", "Ip.", "Ip.", "Mo.", "Mo.", "Ip.", "Ip.", "Fra.", "Fra.", "Fra.", "Fra."],
+      "url_fr": ["https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264261", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264394", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264413", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264418", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264146", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264339", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264307", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264308", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264338", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264169", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264118", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264127", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267901", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267687", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267688", "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267829"],
+      "url_de": ["https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264261", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264394", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264413", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264418", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264146", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264339", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264307", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264308", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264338", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264169", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264118", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264127", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267901", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267687", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267688", "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267829"]
     }
   },
   "items": [
@@ -82,6 +82,27 @@
       "tags_it": "Migrazione"
     },
     {
+      "shortId": "26.8260",
+      "title": "Dépôts de déchets pour les nouvelles centrales nucléaires",
+      "title_de": "Atommüllager für neue AKWs",
+      "author": "Gantenbein Laura",
+      "party": "VERT-E-S",
+      "type": "Fra.",
+      "status": "Erledigt / Liquidé",
+      "council": "NR",
+      "department": "UVEK",
+      "date": "2026-12-08",
+      "date_maj": "2026-12-15",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268260",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268260",
+      "mention": "Élu & Conseil fédéral",
+      "text": "<p>Le Conseil fédéral peut-il exclure qu’un blocage prolongé concernant les justifications techniques relatives à la construction à Nord des Lägern conduise à une réévaluation fondamentale du choix du site – y compris un retour à des roches d’accueil situées à moindre profondeur, telles que les couches d’Effingen dans le canton de Soleure, au pied sud du Jura&nbsp;?<\/p>",
+      "text_de": "<p>Kann der Bundesrat ausschliessen, dass eine anhaltende Blockade bei den bautechnischen Nachweisen in Nördlich Lägern zu einer grundsätzlichen Überprüfung der Standortwahl führt – einschliesslich eines Rückkommens auf weniger tief liegende Wirtgesteine wie die Effinger Schichten im Kanton Solothurn am Jura Südfuss?<\/p>",
+      "tags": "Environnement|Énergie",
+      "tags_de": "Umwelt|Energie",
+      "tags_it": "Ambiente|Energia"
+    },
+    {
       "shortId": "26.8205",
       "title": "Dépôt en couches géologiques profondes. Conséquences d’une procédure d’autorisation générale plus longue",
       "title_de": "Geologisches Tiefenlager: Rahmenbewilligungsverfahren verlängert sich: Auswirkungen",
@@ -101,6 +122,28 @@
       "tags": "Environnement|Énergie",
       "tags_de": "Umwelt|Energie",
       "tags_it": "Ambiente|Energia"
+    },
+    {
+      "shortId": "26.4701",
+      "title": "Garantir la concrétisation complète du Plan d'action Doubs",
+      "title_de": "Die vollständige Umsetzung des Aktionsplans für den Doubs sicherstellen",
+      "title_it": "Garantire la completa attuazione del Piano d'azione Doubs",
+      "author": "Crevoisier Crelier Mathilde",
+      "party": "PS",
+      "type": "Mo.",
+      "status": "In Kommission des Nationalrats / En commission du Conseil national",
+      "council": "SR",
+      "department": "UVEK",
+      "date": "2026-10-02",
+      "date_maj": "2026-12-15",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701",
+      "mention": "Élu",
+      "text": "<p>Le Conseil fédéral est chargé de garantir la mise à disposition des moyens financiers visant à concrétiser les objectifs et mesures du plan d’action Doubs pendant toute la durée de celui-ci, au besoin en priorisant ces projets au sein des crédits concernés.<\/p>",
+      "text_de": "<p>Der Bundesrat wird beauftragt, für die gesamte Laufzeit des Aktionsplans für den Doubs die Bereitstellung der Finanzmittel sicherzustellen, die zur Umsetzung der Massnahmen und zur Erreichung der Ziele des Aktionsplans nötig sind, und nötigenfalls die entsprechenden Projekte im Rahmen der jeweiligen Kredite zu priorisieren.<\/p>",
+      "tags": "Finances|Environnement",
+      "tags_de": "Finanzwesen|Umwelt",
+      "tags_it": "Finanze|Ambiente"
     },
     {
       "shortId": "26.4261",
@@ -123,28 +166,6 @@
       "tags": "Politique d'Etat|Protection sociale|Santé",
       "tags_de": "Staatspolitik|Sozialer Schutz|Gesundheit",
       "tags_it": "Politica nazionale|Protezione sociale|Salute"
-    },
-    {
-      "shortId": "26.8260",
-      "title": "Dépôts de déchets pour les nouvelles centrales nucléaires",
-      "title_de": "Atommüllager für neue AKWs",
-      "author": "Gantenbein Laura",
-      "party": "VERT-E-S",
-      "type": "Fra.",
-      "status": "Erledigt / Liquidé",
-      "council": "NR",
-      "department": "UVEK",
-      "date": "2026-12-08",
-      "date_maj": "2026-12-15",
-      "statut_change_date": "2026-12-15",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268260",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268260",
-      "mention": "Élu & Conseil fédéral",
-      "text": "<p>Le Conseil fédéral peut-il exclure qu’un blocage prolongé concernant les justifications techniques relatives à la construction à Nord des Lägern conduise à une réévaluation fondamentale du choix du site – y compris un retour à des roches d’accueil situées à moindre profondeur, telles que les couches d’Effingen dans le canton de Soleure, au pied sud du Jura&nbsp;?<\/p>",
-      "text_de": "<p>Kann der Bundesrat ausschliessen, dass eine anhaltende Blockade bei den bautechnischen Nachweisen in Nördlich Lägern zu einer grundsätzlichen Überprüfung der Standortwahl führt – einschliesslich eines Rückkommens auf weniger tief liegende Wirtgesteine wie die Effinger Schichten im Kanton Solothurn am Jura Südfuss?<\/p>",
-      "tags": "Environnement|Énergie",
-      "tags_de": "Umwelt|Energie",
-      "tags_it": "Ambiente|Energia"
     },
     {
       "shortId": "26.4750",
@@ -253,29 +274,6 @@
       "tags": "Environnement|Agriculture",
       "tags_de": "Umwelt|Landwirtschaft",
       "tags_it": "Ambiente|Agricoltura"
-    },
-    {
-      "shortId": "26.4701",
-      "title": "Garantir la concrétisation complète du Plan d'action Doubs",
-      "title_de": "Die vollständige Umsetzung des Aktionsplans für den Doubs sicherstellen",
-      "title_it": "Garantire la completa attuazione del Piano d'azione Doubs",
-      "author": "Crevoisier Crelier Mathilde",
-      "party": "PS",
-      "type": "Mo.",
-      "status": "In Kommission des Nationalrats / En commission du Conseil national",
-      "council": "SR",
-      "department": "UVEK",
-      "date": "2026-10-02",
-      "date_maj": "2026-12-15",
-      "statut_change_date": "2026-12-15",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701",
-      "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé de garantir la mise à disposition des moyens financiers visant à concrétiser les objectifs et mesures du plan d’action Doubs pendant toute la durée de celui-ci, au besoin en priorisant ces projets au sein des crédits concernés.<\/p>",
-      "text_de": "<p>Der Bundesrat wird beauftragt, für die gesamte Laufzeit des Aktionsplans für den Doubs die Bereitstellung der Finanzmittel sicherzustellen, die zur Umsetzung der Massnahmen und zur Erreichung der Ziele des Aktionsplans nötig sind, und nötigenfalls die entsprechenden Projekte im Rahmen der jeweiligen Kredite zu priorisieren.<\/p>",
-      "tags": "Finances|Environnement",
-      "tags_de": "Finanzwesen|Umwelt",
-      "tags_it": "Finanze|Ambiente"
     },
     {
       "shortId": "26.4339",

@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-16T09:25:59",
-    "total_count": 178,
+    "updated": "2026-12-16T20:38:41",
+    "total_count": 182,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": []
+    "new_ids": ["26.4862", "26.4863", "26.4867", "26.4872"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -40,6 +40,74 @@
     }
   },
   "items": [
+    {
+      "shortId": "26.4862",
+      "title": "Médicaments à l’école : garantir la sécurité des élèves et clarifier les responsabilités du personnel scolaire",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Dobler Loïc",
+      "party": "PS",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-16",
+      "date_maj": "2026-12-16",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264862",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264862",
+      "mention": "Titre uniquement",
+      "text": "<p>Le Conseil fédéral est prié de répondre aux questions suivantes :<\/p><p>1. Le droit fédéral permet-il au personnel scolaire d’administrer à un élève un médicament qui lui a été personnellement prescrit ? Quelles dispositions s’appliquent respectivement à l’aide à la prise d’un traitement, à son administration et à l’administration d’un médicament d’urgence ?<br>2. Quelles conditions doivent être réunies pour permettre ces interventions ? Quelle portée faut-il reconnaître à une prescription médicale, au consentement des représentants légaux, à un protocole individuel écrit et à une formation adaptée ?<br>3. Considère-t-il que les dispositifs cantonaux autorisant de telles interventions sont compatibles avec la LPTh ? A-t-il connaissance de divergences d’interprétation du droit fédéral et estime-t-il nécessaire de les clarifier avec les cantons ?<br>4. Comment les obligations d’assistance en situation d’urgence s’articulent-elles avec les règles relatives aux médicaments ? Quel cadre de responsabilité s’applique au personnel scolaire qui intervient conformément à un protocole médical ? Quels aspects relèvent du droit fédéral, respectivement du droit cantonal ?<br>5. Estime-t-il nécessaire d’établir, avec les cantons (p. ex. la CDIP) et les professionnels concernés, un cadre commun précisant les interventions admissibles et leurs conditions ?<\/p>"
+    },
+    {
+      "shortId": "26.4863",
+      "title": "Transports publics accessibles : faut-il débloquer des moyens supplémentaires ?",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Dobler Loïc",
+      "party": "PS",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-16",
+      "date_maj": "2026-12-16",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264863",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264863",
+      "mention": "Élu",
+      "text": "<p>La loi sur l'égalité pour les handicapés donnait jusqu'à la fin 2023 pour rendre les transports publics accessibles aux personnes handicapées. Trois ans après cette échéance, celles-ci se heurtent toujours à des obstacles dans les gares comme aux arrêts.<\/p><p>Le Conseil fédéral est prié de répondre aux questions suivantes :<\/p><p>1. Où en est la mise en conformité des gares, des arrêts de tram et de bus ainsi que des véhicules dans chaque canton ? Comment a-t-elle évolué depuis le début 2024 ?<br>2. Les cantons qui accusaient alors un retard l'ont-ils comblé ?<br>3. Quel est le coût estimé des travaux restant à réaliser ?<br>4. Comment s'assure-t-il que des solutions de remplacement sont réellement proposées et connues des personnes concernées ?<br>5. Juge-t-il nécessaire de débloquer des moyens financiers supplémentaires pour les cantons, les communes et les entreprises de transport ? Dans la négative, comment entend-il garantir le respect de la loi ?<br>6. Quel délai juge-t-il acceptable pour achever la mise en conformité ?<\/p>"
+    },
+    {
+      "shortId": "26.4867",
+      "title": "Médicaments dans l'accueil extrafamilial : garantir la sécurité des enfants et clarifier les responsabilités du personnel",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Dobler Loïc",
+      "party": "PS",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-16",
+      "date_maj": "2026-12-16",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264867",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264867",
+      "mention": "Titre uniquement",
+      "text": "<p>Le Conseil fédéral est prié de répondre aux questions suivantes :<\/p><ol><li>Le droit fédéral permet-il au personnel des crèches, des unités d'accueil pour écoliers (UAPE) et des crèches à domicile d'administrer à un enfant un médicament prescrit ? Quelles règles s'appliquent à l'aide à la prise, à l'administration, aux urgences et aux médicaments sans ordonnance ?<\/li><li>Quelles conditions doivent être réunies ? Quelle portée ont la prescription médicale, le consentement des représentants légaux, un protocole individuel écrit et une formation adaptée ?<\/li><li>Les réglementations cantonales autorisant ces interventions sont-elles compatibles avec la LPTh ? Le Conseil fédéral a-t-il connaissance de divergences d'interprétation à clarifier avec les cantons ?<\/li><li>Comment l'obligation d'assistance en cas d'urgence s'articule-t-elle avec les règles sur les médicaments ? Quelle responsabilité encourent les personnes qui interviennent selon un protocole médical et leur employeur ? Qu'est-ce qui relève du droit fédéral ou cantonal ?<\/li><li>Faut-il établir, avec les cantons (p. ex. la CDAS) et les milieux concernés, un cadre commun précisant les interventions admissibles et leurs conditions ?<\/li><\/ol>"
+    },
+    {
+      "shortId": "26.4872",
+      "title": "Garantir l'égalité d'accès aux marchés publics de la Confédération en supprimant les clauses d'exclusion liées à la langue",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Juillard Charles",
+      "party": "Le Centre",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "SR",
+      "date": "2026-12-16",
+      "date_maj": "2026-12-16",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264872",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264872",
+      "mention": "Titre uniquement",
+      "text": "<p>Le Conseil fédéral est chargé de modifier les bases légales pertinentes — notamment la loi fédérale sur les marchés publics (LMP) et son ordonnance d'exécution (OMP) si nécessaire— ainsi que les directives internes d'acquisition afin d'interdire toute clause ou exigence linguistique ayant pour effet d'exclure des soumissionnaires maîtrisant au moins l'une des langues officielles de la Confédération, sauf lorsque la maîtrise d'une langue spécifique est objectivement indispensable à l'exécution même de la prestation.<\/p>"
+    },
     {
       "shortId": "26.4818",
       "title": "Beyond Gravity – Bilan d’étape de la mise en œuvre de la motion 24.3477 et perspectives stratégiques",

@@ -2,7 +2,7 @@
   "meta": {
     "sessions": "5216",
     "count": 928,
-    "updated": "2026-12-16 21:01:43.626443"
+    "updated": "2026-12-17 01:48:01.426617"
   },
   "new_ids": ["426534", "426559", "426625", "426655", "426733", "426803", "426382", "426510", "426591", "426638", "426640", "426658", "426664", "426667", "426669", "426673", "426678", "426709", "426712", "426718", "426737", "426739", "426741", "426742", "426743", "426752", "426753", "426755", "426758", "426760", "426763", "426764", "426768", "426773", "426776", "426777", "426781", "426783", "426786", "426787", "427103", "427129", "428098", "427611", "427729", "427754", "427806", "427840", "427853", "427856", "427860", "427872", "427877", "427919", "427920", "427925", "427927", "427930", "427932", "427944", "427952", "427955", "427964", "427967", "427981", "427988", "427991", "428008", "428009", "428012", "428014", "428015", "428017", "428022", "428025", "428028", "428030", "428031", "428033", "428034", "428040", "428047", "428049", "428050", "428053", "428054", "428055", "428056", "428057", "428058", "428060", "428061", "428064", "428069", "428094", "428105", "428109", "428110", "428111", "428114", "428119", "428121", "428125", "428126", "428128", "428132", "428133", "428134", "428142", "428145"],
   "items": [
@@ -17618,7 +17618,7 @@
     },
     {
       "id": "427991",
-      "id_subject": "83724",
+      "id_subject": "83717",
       "id_session": "5216",
       "sort_order": 1,
       "date": "20261216",
@@ -17627,11 +17627,11 @@
       "function_speaker": "1VP-F",
       "party": "S",
       "canton": "JU",
-      "affair_id": "20264044",
-      "business_number": "26.4044",
-      "business_title_fr": "Taxe d'immigration. Un instrument libéral pour gérer l'immigration",
-      "business_title_de": "Zuwanderungsabgabe. Ein liberales Instrument der Zuwanderungssteuerung",
-      "business_title_it": "Tassa d'immigrazione. Uno strumento liberale per gestire l'immigrazione",
+      "affair_id": "20263743",
+      "business_number": "26.3743",
+      "business_title_fr": "Taxe d'immigration. Un instrument pour renforcer la transparence des coûts et gérer la migration",
+      "business_title_de": "Zuwanderungsabgabe. Ein Instrument für Kostenwahrheit und Steuerungsfähigkeit im Bereich der Migration",
+      "business_title_it": "Tassa d'immigrazione. Uno strumento per gestire la migrazione ripartendo i costi in base al principio di causalità",
       "department": "EJPD",
       "text": "La présidente (Crevoisier Crelier Mathilde, première vice-présidente): Avec l'accord de leurs auteurs, nous menons une discussion commune pour les deux motions. Le Conseil fédéral propose d'adopter les deux motions. La parole est d'abord à M. Caroni et puis a Mme Z'graggen.\n",
       "language": "JU"
@@ -17640,7 +17640,7 @@
       "id": "428008",
       "id_subject": "83717",
       "id_session": "5216",
-      "sort_order": 3,
+      "sort_order": 5,
       "date": "20261216",
       "council": "S",
       "speaker": "Crevoisier Crelier Mathilde",

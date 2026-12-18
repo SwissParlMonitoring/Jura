@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-17T17:29:41",
+    "updated": "2026-12-18T00:06:06",
     "total_count": 182,
     "source": "Swiss Parliament API",
     "legislature": 52,
@@ -40,6 +40,28 @@
     }
   },
   "items": [
+    {
+      "shortId": "26.3916",
+      "title": "Garantir le fonctionnement de la ligne d'aide aux victimes 142 sur l'ensemble du territoire",
+      "title_de": "Gewährleistung des Betriebs der Opferhilfenummer 142 in der ganzen Schweiz",
+      "title_it": "Garantire il funzionamento della linea di assistenza alle vittime 142 su tutto il territorio",
+      "author": "Crevoisier Crelier Mathilde",
+      "party": "PS",
+      "type": "Ip.",
+      "status": "Erledigt / Liquidé",
+      "council": "SR",
+      "department": "UVEK",
+      "date": "2026-06-19",
+      "date_maj": "2026-12-17",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263916",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263916",
+      "mention": "Titre uniquement",
+      "text": "<p>La Suisse possède plusieurs numéros courts pour les situations d’urgence&nbsp;: le service d'urgence européen (112), l’appel d'urgence de la police (117), la centrale d’alarme feu (118), l’appel d'urgence sanitaire (144), l’appel d’urgence en cas d’intoxication (145), la main tendue (143), le secours téléphonique pour les enfants et les jeunes (147). Depuis le 1<sup>er<\/sup>&nbsp;mai 2026, une ligne de secours téléphonique pour les victimes de violence domestique, le 142, est également en service. Ces différents numéros permettent à la population d’atteindre gratuitement le service d’urgence ou de conseil nécessaire.<\/p><p>L’introduction de la ligne pour l’aide aux victimes 142 s’est accompagnée d’une révision des ordonnances correspondantes, l’ordonnance sur les services de télécommunication (OST, RS&nbsp;784.101.1) et l’ordonnance sur les ressources d'adressage dans le domaine des télécommunications (ORAT&nbsp;; RS&nbsp;784.104), qui distinguent clairement les services d’urgence et les services d’aide et de conseil, dont relève le numéro 142 (art.&nbsp;28 et 28a ORAT). Les deux ordonnances révisées entrent en vigueur le 1<sup>er<\/sup>&nbsp;juillet 2026.<\/p><p>Or dans les zones frontalières, le fonctionnement des numéros courts présente des défis techniques liés à l'interconnexion automatique avec les réseaux étrangers. Le cas échéant, si l'acheminement est garanti pour les numéros d'urgence au sens strict, il subsiste des incertitudes pour les 142, qui relève d'un service d'aide et de conseil.<\/p><p>Dès lors, le Conseil fédéral est prié de répondre à la question suivante: quelles sont les mesures prévues pour garantir l'acheminement des appels téléphoniques sur la ligne d'aide aux victimes 142, indépendamment du réseau capté et y compris dans les zones frontalières?<\/p>",
+      "text_de": "<p>In der Schweiz stehen mehrere Kurznummern für Notfälle zur Verfügung: europäischer Notruf&nbsp;(112), Polizei&nbsp;(117), Feuerwehr&nbsp;(118), Sanität&nbsp;(144), Tox-Zentrum&nbsp;(145), dargebotene Hand&nbsp;(143) sowie die Telefonhilfe für Kinder und Jugendliche&nbsp;(147). Seit dem 1.&nbsp;Mai&nbsp;2026 ist zudem die Opferhilfe-Nummer&nbsp;142 für Opfer häuslicher Gewalt in Betrieb.<sup><\/sup> Über diese verschiedenen Nummern kann die Bevölkerung kostenlos den jeweils erforderlichen Notruf- oder Beratungsdienst erreichen.<\/p><p>Die Einführung der Opferhilfe-Nummer&nbsp;142 ging mit einer Revision der entsprechenden Verordnungen einher, nämlich der Verordnung über Fernmeldedienste (FDV; SR 784.101.1) und der Verordnung über die Adressierungselemente im Fernmeldebereich (AEFV; SR 784.104). Diese unterscheiden klar zwischen Notdiensten sowie Hilfs- und Beratungsdiensten, denen die Nummer&nbsp;142 zugeordnet ist (Artikel 28 und 28a AEFV). Die beiden revidierten Verordnungen treten am 1.&nbsp;Juli&nbsp;2026 in Kraft.<sup><\/sup><\/p><p>In Grenzgebieten ergeben sich beim Betrieb von Kurznummern jedoch technische Herausforderungen im Zusammenhang mit der automatischen Verbindung mit ausländischen Netzen. Während die Weiterleitung von Anrufen an Notrufnummern im engeren Sinne gewährleistet ist, bestehen hinsichtlich der Nummer&nbsp;142, die einem Hilfs- und Beratungsdienst zugeordnet ist, weiterhin Unsicherheiten.<\/p><p>Welche Massnahmen sind vorgesehen, um die Weiterleitung von Anrufen an die Opferhilfe-Nummer&nbsp;142 unabhängig vom jeweils genutzten Netz auch in Grenzgebieten sicherzustellen?<\/p>",
+      "tags": "Politique internationale|Médias et communication",
+      "tags_de": "Internationale Politik|Medien und Kommunikation",
+      "tags_it": "Politica internazionale|Media e comunicazione"
+    },
     {
       "shortId": "26.4862",
       "title": "Médicaments à l’école : garantir la sécurité des élèves et clarifier les responsabilités du personnel scolaire",
@@ -783,29 +805,6 @@
       "mention": "Élu",
       "text": "<p>Se fondant sur l’art.&nbsp;160, al.&nbsp;1, de la Constitution fédérale, le canton d’Argovie soumet à l’Assemblée fédérale l’initiative suivante&nbsp;:<\/p><p>Le Grand Conseil du canton d’Argovie demande à l’Assemblée fédérale d’accélérer la planification du développement d’une infrastructure ferroviaire performante sur l’axe national est-ouest en lui accordant la plus haute priorité et de garantir que les mesures d’infrastructure nécessaires dans la région d’Olten-Aarau-Zurich sont prévues dans le cadre du message&nbsp;2031. En outre, le message&nbsp;2027 doit impérativement inclure les moyens financiers destinés à des mesures permettant de décharger les infrastructures dans la région d’Olten-Aarau-Zurich, afin de maîtriser à court terme le trafic attendu jusqu’à la prochaine étape d’aménagement, ainsi que la planification de l’aménagement de l’axe national est-ouest.<\/p>",
       "text_de": "<p>Gestützt auf den Artikel 160 Absatz 1 der Bundesverfassung reicht der Kanton Aargau folgende Standesinitiative ein:<\/p><p>Der Grosse Rat des Kantons Aargau ersucht die Bundesversammlung, die Planungen für die Weiterentwicklung einer leistungsstarken Bahninfrastruktur auf der nationalen Ost-West-Achse mit höchster Priorität voranzutreiben und die erforderlichen lnfrastrukturmassnahmen im Raum Olten-Aarau-Zürich mit der Botschaft 2031 zu sichern. Ebenfalls müssen die finanziellen Mittel für infrastrukturelle Entlastungsmassnahmen im Raum Olten-Aarau-Zürich zur unmittelbaren Bewältigung des bis zum nächsten Ausbauschritt prognostizierten Verkehrs und die Planungen für die nationale Ost-West-Achse in der Botschaft 2027 enthalten sein.<\/p>"
-    },
-    {
-      "shortId": "26.3916",
-      "title": "Garantir le fonctionnement de la ligne d'aide aux victimes 142 sur l'ensemble du territoire",
-      "title_de": "Gewährleistung des Betriebs der Opferhilfenummer 142 in der ganzen Schweiz",
-      "title_it": "Garantire il funzionamento della linea di assistenza alle vittime 142 su tutto il territorio",
-      "author": "Crevoisier Crelier Mathilde",
-      "party": "PS",
-      "type": "Ip.",
-      "status": "Erledigt / Liquidé",
-      "council": "SR",
-      "department": "UVEK",
-      "date": "2026-06-19",
-      "date_maj": "2026-12-17",
-      "statut_change_date": "2026-12-17",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263916",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263916",
-      "mention": "Titre uniquement",
-      "text": "<p>La Suisse possède plusieurs numéros courts pour les situations d’urgence&nbsp;: le service d'urgence européen (112), l’appel d'urgence de la police (117), la centrale d’alarme feu (118), l’appel d'urgence sanitaire (144), l’appel d’urgence en cas d’intoxication (145), la main tendue (143), le secours téléphonique pour les enfants et les jeunes (147). Depuis le 1<sup>er<\/sup>&nbsp;mai 2026, une ligne de secours téléphonique pour les victimes de violence domestique, le 142, est également en service. Ces différents numéros permettent à la population d’atteindre gratuitement le service d’urgence ou de conseil nécessaire.<\/p><p>L’introduction de la ligne pour l’aide aux victimes 142 s’est accompagnée d’une révision des ordonnances correspondantes, l’ordonnance sur les services de télécommunication (OST, RS&nbsp;784.101.1) et l’ordonnance sur les ressources d'adressage dans le domaine des télécommunications (ORAT&nbsp;; RS&nbsp;784.104), qui distinguent clairement les services d’urgence et les services d’aide et de conseil, dont relève le numéro 142 (art.&nbsp;28 et 28a ORAT). Les deux ordonnances révisées entrent en vigueur le 1<sup>er<\/sup>&nbsp;juillet 2026.<\/p><p>Or dans les zones frontalières, le fonctionnement des numéros courts présente des défis techniques liés à l'interconnexion automatique avec les réseaux étrangers. Le cas échéant, si l'acheminement est garanti pour les numéros d'urgence au sens strict, il subsiste des incertitudes pour les 142, qui relève d'un service d'aide et de conseil.<\/p><p>Dès lors, le Conseil fédéral est prié de répondre à la question suivante: quelles sont les mesures prévues pour garantir l'acheminement des appels téléphoniques sur la ligne d'aide aux victimes 142, indépendamment du réseau capté et y compris dans les zones frontalières?<\/p>",
-      "text_de": "<p>In der Schweiz stehen mehrere Kurznummern für Notfälle zur Verfügung: europäischer Notruf&nbsp;(112), Polizei&nbsp;(117), Feuerwehr&nbsp;(118), Sanität&nbsp;(144), Tox-Zentrum&nbsp;(145), dargebotene Hand&nbsp;(143) sowie die Telefonhilfe für Kinder und Jugendliche&nbsp;(147). Seit dem 1.&nbsp;Mai&nbsp;2026 ist zudem die Opferhilfe-Nummer&nbsp;142 für Opfer häuslicher Gewalt in Betrieb.<sup><\/sup> Über diese verschiedenen Nummern kann die Bevölkerung kostenlos den jeweils erforderlichen Notruf- oder Beratungsdienst erreichen.<\/p><p>Die Einführung der Opferhilfe-Nummer&nbsp;142 ging mit einer Revision der entsprechenden Verordnungen einher, nämlich der Verordnung über Fernmeldedienste (FDV; SR 784.101.1) und der Verordnung über die Adressierungselemente im Fernmeldebereich (AEFV; SR 784.104). Diese unterscheiden klar zwischen Notdiensten sowie Hilfs- und Beratungsdiensten, denen die Nummer&nbsp;142 zugeordnet ist (Artikel 28 und 28a AEFV). Die beiden revidierten Verordnungen treten am 1.&nbsp;Juli&nbsp;2026 in Kraft.<sup><\/sup><\/p><p>In Grenzgebieten ergeben sich beim Betrieb von Kurznummern jedoch technische Herausforderungen im Zusammenhang mit der automatischen Verbindung mit ausländischen Netzen. Während die Weiterleitung von Anrufen an Notrufnummern im engeren Sinne gewährleistet ist, bestehen hinsichtlich der Nummer&nbsp;142, die einem Hilfs- und Beratungsdienst zugeordnet ist, weiterhin Unsicherheiten.<\/p><p>Welche Massnahmen sind vorgesehen, um die Weiterleitung von Anrufen an die Opferhilfe-Nummer&nbsp;142 unabhängig vom jeweils genutzten Netz auch in Grenzgebieten sicherzustellen?<\/p>",
-      "tags": "Politique internationale|Médias et communication",
-      "tags_de": "Internationale Politik|Medien und Kommunikation",
-      "tags_it": "Politica internazionale|Media e comunicazione"
     },
     {
       "shortId": "26.3968",

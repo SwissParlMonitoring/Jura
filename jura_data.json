@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-21T20:35:11",
+    "updated": "2026-12-22T02:31:13",
     "total_count": 183,
     "source": "Swiss Parliament API",
     "legislature": 52,
@@ -40,6 +40,28 @@
     }
   },
   "items": [
+    {
+      "shortId": "26.4701",
+      "title": "Garantir la concrétisation complète du Plan d'action Doubs",
+      "title_de": "Die vollständige Umsetzung des Aktionsplans für den Doubs sicherstellen",
+      "title_it": "Garantire la completa attuazione del Piano d'azione Doubs",
+      "author": "Crevoisier Crelier Mathilde",
+      "party": "PS",
+      "type": "Mo.",
+      "status": "Zugewiesen an die behandelnde Kommission / Attribué à la commission compétente",
+      "council": "SR",
+      "department": "UVEK",
+      "date": "2026-10-02",
+      "date_maj": "2026-12-21",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701",
+      "mention": "Élu",
+      "text": "<p>Le Conseil fédéral est chargé de garantir la mise à disposition des moyens financiers visant à concrétiser les objectifs et mesures du plan d’action Doubs pendant toute la durée de celui-ci, au besoin en priorisant ces projets au sein des crédits concernés.<\/p>",
+      "text_de": "<p>Der Bundesrat wird beauftragt, für die gesamte Laufzeit des Aktionsplans für den Doubs die Bereitstellung der Finanzmittel sicherzustellen, die zur Umsetzung der Massnahmen und zur Erreichung der Ziele des Aktionsplans nötig sind, und nötigenfalls die entsprechenden Projekte im Rahmen der jeweiligen Kredite zu priorisieren.<\/p>",
+      "tags": "Finances|Environnement",
+      "tags_de": "Finanzwesen|Umwelt",
+      "tags_it": "Finanze|Ambiente"
+    },
     {
       "shortId": "26.5144",
       "title": "Trains à deux étages entre Bienne et Bâle via Delémont et Laufon : la mise au gabarit sera-t-elle réalisée et financée à temps ?",
@@ -307,29 +329,6 @@
       "tags": "Environnement|Énergie",
       "tags_de": "Umwelt|Energie",
       "tags_it": "Ambiente|Energia"
-    },
-    {
-      "shortId": "26.4701",
-      "title": "Garantir la concrétisation complète du Plan d'action Doubs",
-      "title_de": "Die vollständige Umsetzung des Aktionsplans für den Doubs sicherstellen",
-      "title_it": "Garantire la completa attuazione del Piano d'azione Doubs",
-      "author": "Crevoisier Crelier Mathilde",
-      "party": "PS",
-      "type": "Mo.",
-      "status": "Zugewiesen an die behandelnde Kommission / Attribué à la commission compétente",
-      "council": "SR",
-      "department": "UVEK",
-      "date": "2026-10-02",
-      "date_maj": "2026-12-21",
-      "statut_change_date": "2026-12-21",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264701",
-      "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé de garantir la mise à disposition des moyens financiers visant à concrétiser les objectifs et mesures du plan d’action Doubs pendant toute la durée de celui-ci, au besoin en priorisant ces projets au sein des crédits concernés.<\/p>",
-      "text_de": "<p>Der Bundesrat wird beauftragt, für die gesamte Laufzeit des Aktionsplans für den Doubs die Bereitstellung der Finanzmittel sicherzustellen, die zur Umsetzung der Massnahmen und zur Erreichung der Ziele des Aktionsplans nötig sind, und nötigenfalls die entsprechenden Projekte im Rahmen der jeweiligen Kredite zu priorisieren.<\/p>",
-      "tags": "Finances|Environnement",
-      "tags_de": "Finanzwesen|Umwelt",
-      "tags_it": "Finanze|Ambiente"
     },
     {
       "shortId": "26.4261",

@@ -2,10 +2,6 @@ name: Update Jura Debates Data
 
 on:
   workflow_dispatch:
-  schedule:
-    # 2x par jour pendant les sessions: 13h et 22h Suisse (12h et 21h UTC)
-    - cron: '0 12 * * *'   # 13h CH
-    - cron: '0 21 * * *'   # 22h CH
 
 permissions:
   contents: write

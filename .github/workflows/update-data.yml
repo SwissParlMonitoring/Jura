@@ -1,9 +1,6 @@
 name: Update Jura Parliament Data
 
 on:
-  schedule:
-    - cron: '0 12 * * *'   # 12h UTC
-    - cron: '0 21 * * *'   # 21h UTC
   workflow_dispatch:
 
 permissions:
